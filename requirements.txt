@@ -1,7 +1,7 @@
-langchain>=1.2,<2
-langchain-openai>=1.1,<2
-langgraph>=1.2,<2
-langgraph-prebuilt>=1.1,<2
+langchain==1.2.14
+langchain-openai==1.2.1
+langgraph==1.2.0
+langgraph-prebuilt==1.1.0
 streamlit==1.45.1
 python-dotenv==1.1.0
-pydantic>=2.7,<3
+pydantic==2.13.4
